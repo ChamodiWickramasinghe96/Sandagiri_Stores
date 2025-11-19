@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="dashBoardContext" prefHeight="289.0" prefWidth="438.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.DashRootController">
+   <children>
+      <ImageView fitHeight="289.0" fitWidth="240.0" layoutX="7.0" pickOnBounds="true">
+         <image>
+            <Image url="@../images/undraw_shopping-app_b80f.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="199.0" layoutY="10.0" prefHeight="19.0" prefWidth="176.0" text="Sandagiri Stores">
+         <font>
+            <Font name="Bodoni MT Condensed Bold" size="30.0" />
+         </font>
+      </Label>
+      <JFXButton layoutX="248.0" layoutY="88.0" onAction="#btnDashboardOnAction" prefHeight="38.0" prefWidth="166.0" style="-fx-background-color: #1abc9c;" text="Dash-Board">
+         <font>
+            <Font name="Book Antiqua Bold" size="24.0" />
+         </font>
+      </JFXButton>
+      <JFXButton layoutX="419.0" layoutY="88.0" onAction="#btnCustomerOnAction" prefHeight="47.0" prefWidth="166.0" style="-fx-background-color: #3498db;" text="Customer">
+         <font>
+            <Font name="Book Antiqua Bold" size="24.0" />
+         </font>
+      </JFXButton>
+      <JFXButton layoutX="248.0" layoutY="144.0" onAction="#btnItemOnAction" prefHeight="41.0" prefWidth="166.0" style="-fx-background-color: #40739e;" text="Item">
+         <font>
+            <Font name="Book Antiqua Bold" size="24.0" />
+         </font>
+      </JFXButton>
+      <JFXButton layoutX="419.0" layoutY="144.0" onAction="#btnOrderOnAction" prefHeight="35.0" prefWidth="166.0" style="-fx-background-color: #e84118;" text="Order">
+         <font>
+            <Font name="Book Antiqua Bold" size="24.0" />
+         </font>
+      </JFXButton>
+      <JFXButton layoutX="336.0" layoutY="200.0" onAction="#btnAboutOnAction" prefHeight="35.0" prefWidth="166.0" style="-fx-background-color: #e1b12c;" text="About">
+         <font>
+            <Font name="Book Antiqua Bold" size="24.0" />
+         </font>
+      </JFXButton>
+      <Label layoutX="7.0" layoutY="268.0" text="sandagiristores@123@gmail.com" />
+      <Label fx:id="lblDate" layoutX="442.0" layoutY="18.0" prefHeight="19.0" prefWidth="86.0" text="yyyy/mm/dd">
+         <font>
+            <Font name="Marlett" size="12.0" />
+         </font>
+      </Label>
+      <Separator layoutX="529.0" layoutY="6.0" orientation="VERTICAL" prefHeight="51.0" prefWidth="4.0" />
+      <Label fx:id="lblTime" layoutX="545.0" layoutY="17.0" prefHeight="19.0" prefWidth="48.0" text="00 : 00">
+         <font>
+            <Font name="Marlett" size="12.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
